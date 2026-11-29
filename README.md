@@ -1,6 +1,6 @@
 # Java-Bus-Management-System
 A Java-based bus management application for managing bus details and bookings.
-# Java Bus Management System
+
 
 ## Project Overview
 The Java Bus Management System is a simple application developed to manage bus details and booking-related operations. It provides a basic interface for managing bus information and handling passenger bookings.
